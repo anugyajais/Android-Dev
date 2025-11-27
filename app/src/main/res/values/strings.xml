@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ComposeUI Demo</string>
+    <string name="title_activity_text_modifier">TextModifier</string>
+    <string name="title_activity_text_input">TextInput</string>
+    <string name="title_activity_comlumn_row_box">ComlumnRowBox</string>
+    <string name="title_activity_anugya_jaiswal21">AnugyaJaiswal21</string>
+</resources>
